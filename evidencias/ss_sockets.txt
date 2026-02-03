@@ -1,0 +1,6 @@
+[tiago@localhost ~]$ sudo ss -lntp | grep nginx
+LISTEN 0      511          0.0.0.0:8080      0.0.0.0:*    users:(("nginx",pid=2462,fd=8),("nginx",pid=2460,fd=8),("nginx",pid=2459,fd=8))
+LISTEN 0      511             [::]:80           [::]:*    users:(("nginx",pid=2462,fd=9),("nginx",pid=2460,fd=9),("nginx",pid=2459,fd=9))
+[tiago@localhost ~]$ 
+
+
